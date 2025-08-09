@@ -1,0 +1,208 @@
+import React from "react";
+
+// React-safe preview of your GitHub Pages site.
+// Deploy the same HTML as index.html to <username>.github.io
+
+const HTML = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Xin Yin, PhD — Epidemiology</title>
+  <meta name="description" content="Xin Yin — Epidemiologist focusing on women's health, GDM, T2D, diet, sleep, and HEOR." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{ --bg:#fffefb; --ink:#0f172a; --muted:#475569; --brand:#06b6d4; --brand-2:#22c55e; --accent:#f97316; --card:#ffffff; --line:#e5e7eb; --chip:#e0f2fe; --shadow:0 8px 30px rgba(2,8,23,.07) }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0}
+    body{font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji"; color:var(--ink); background:radial-gradient(1200px 800px at 10% -10%, #e0f2fe 0, transparent 35%), radial-gradient(1000px 600px at 110% 0%, #dcfce7 0, transparent 40%), var(--bg)}
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1060px; margin:0 auto; padding:0 20px}
+    header{position:sticky; top:0; backdrop-filter:saturate(140%) blur(10px); background:rgba(255,255,255,.7); border-bottom:1px solid var(--line); z-index:50}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .nav .brand{display:flex; align-items:center; gap:14px}
+    .avatar{width:44px; height:44px; border-radius:999px; background:#e2e8f0; border:1px solid var(--line); object-fit:cover}
+    .title{font-weight:700; letter-spacing:.2px}
+    .tag{color:var(--muted); font-size:14px}
+    .menu{display:flex; gap:18px}
+    .menu a{font-size:14px; color:var(--muted)}
+    .menu a.active,.menu a:hover{color:var(--ink)}
+    .hero{padding:60px 0}
+    .hero h1{font-family:Playfair Display, serif; font-size:42px; line-height:1.1; margin:0}
+    .hero p{color:var(--muted); font-size:18px; margin:14px 0 0}
+    .chips{margin-top:20px; display:flex; flex-wrap:wrap; gap:10px}
+    .chip{background:var(--chip); border:1px solid #bae6fd; padding:8px 12px; border-radius:999px; font-size:13px}
+    .cta{margin-top:22px; display:flex; gap:12px; flex-wrap:wrap}
+    .btn{display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); background:#fff; padding:10px 14px; border-radius:12px; box-shadow:var(--shadow); font-weight:600}
+    .btn.primary{background:linear-gradient(90deg, #22d3ee, #34d399); color:#003}
+    section{padding:28px 0}
+    .card{background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:22px}
+    h2{font-size:24px; margin:0 0 14px}
+    .two{display:grid; grid-template-columns:1fr; gap:16px}
+    @media(min-width:820px){.two{grid-template-columns:1fr 1fr}}
+    .list .item{padding:14px 0; border-bottom:1px dashed var(--line)}
+    .list .item:last-child{border-bottom:0}
+    .meta{color:var(--muted); font-size:14px}
+    .pubs li{padding:14px 0; border-bottom:1px dashed var(--line)}
+    .pubs li:last-child{border-bottom:0}
+    .pubs .t{font-weight:600}
+    .pubs .a{color:#0b1032; font-size:14px; margin-top:3px}
+    footer{border-top:1px solid var(--line); padding:28px 0; color:var(--muted); font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img class="avatar" src="" alt="Xin Yin" />
+        <div>
+          <div class="title">Xin Yin, PhD</div>
+          <div class="tag">Epidemiologist · Women's Health · HEOR</div>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#about" class="active">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="hero">
+      <h1>Hello, I’m Xin Yin.</h1>
+      <p>I study how pregnancy-related factors, diet, and sleep shape long‑term cardiometabolic health—especially the transition from gestational diabetes to type 2 diabetes. I use prospective cohorts and real‑world data to inform prevention and policy.</p>
+      <div class="chips">
+        <span class="chip">GDM → T2D</span>
+        <span class="chip">Planetary Health Diet</span>
+        <span class="chip">Sleep & Metabolic Health</span>
+        <span class="chip">HEOR & Real‑World Evidence</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="mailto:yinxin@u.nus.edu">Email</a>
+        <a class="btn" href="https://scholar.google.se/citations?hl=en&user=AJ1Z4ToAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://www.linkedin.com/in/xin-yin-473786183/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="research" class="two">
+      <div class="card">
+        <h2>Research Focus</h2>
+        <ul class="list">
+          <li class="item"><strong>Pregnancy complications & chronic disease:</strong> GDM and risk of T2D/CVD, with emphasis on Asian populations.</li>
+          <li class="item"><strong>Dietary patterns & weight change:</strong> Planetary Health Diet and long‑term weight trajectories.</li>
+          <li class="item"><strong>Sleep & metabolic health:</strong> Daytime sleepiness, snoring, and glucose metabolism after GDM.</li>
+          <li class="item"><strong>HEOR & RWE:</strong> Claims/EHR analytics, chart reviews, ITC and meta‑analysis.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Current Position</h2>
+        <div class="list">
+          <div class="item">
+            <div class="t"><strong>Research Fellow</strong> · Global Center for Asian Women's Health, NUS Medicine</div>
+            <div class="meta">2023 – Present · Singapore</div>
+            <ul style="margin:.5rem 0 0 1.2rem; padding:0">
+              <li>Lead analyses on PHDI, GDM→T2D, and sleep–T2D.</li>
+              <li>Coordinate MRI & NIH Toolbox modules in an ongoing RCT.</li>
+              <li>Mentor junior researchers and students.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="card">
+        <h2>Selected Publications</h2>
+        <ul class="pubs" style="list-style:none; padding:0; margin:0">
+          <li>
+            <div class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/40042841/" target="_blank" rel="noopener">Sleep Characteristics and Long‑Term Risk of Type 2 Diabetes Among Women With Gestational Diabetes</a> · <em>JAMA Network Open</em> (2025)</div>
+            <div class="a">Yin X, Bao W, Ley SH, Yang J, Cuffe SB, Yu G, Chavarro JE, Liu P, Zhou JH, Tobias DK, Hu FB, Zhang C</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/39970507/" target="_blank" rel="noopener">Interaction between polygenic risk score and reproductive factors in relation to lung cancer risk among Singaporean Chinese women</a> · <em>Public Health</em> (2025)</div>
+            <div class="a">Yin X, Chai JF, Lai GGY, Tan DSW, Lim DWT, Seow A, Sim X, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/38375919/" target="_blank" rel="noopener">Association between reproductive factors with lung cancer incidence and mortality: Asia Cohort Consortium</a> · <em>International Journal of Cancer</em> (2024)</div>
+            <div class="a">Yin X, Kishida R, Abe SK, Islam MR, Rahman MS, Saito E, Lan Q, Blechter B, Merritt M, Choi JY, Shin A, Katagiri R, Shu XO, Sawada N, Tamakoshi A, Koh WP, Tsuji I, Nagata C, Park SK, Kweon SS, Gao YT, Tsugane S, Kimura T, Yuan JM, Lu Y, Kanemura S, Sugawara Y, Wada K, Shin MH, Ahsan H, Boffetta P, Chia KS, Qiao YL, Rothman N, Zheng W, Inoue M, Kang D, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/37619815/" target="_blank" rel="noopener">When and where to exercise: Personal exposure to urban tropical airborne pollutants in Singapore</a> · <em>Science of The Total Environment</em> (2024)</div>
+            <div class="a">Yin X, Zhang X, Tan YQ, Tan J, Tan J, Koh D, Wang P, Wong J, Lee HP, Koh WP, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0013935123011969" target="_blank" rel="noopener">Cooking fumes and nasal microbiota: A pilot study</a> · <em>Environmental Research</em> (2023)</div>
+            <div class="a">Jin XEF, Low DY, Ang L, Lu L, Yin X, Tan YQ, Lee AKY, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9755194/" target="_blank" rel="noopener">Dietary factors and lung cancer by EGFR status & histology</a> · <em>Frontiers in Public Health</em> (2022)</div>
+            <div class="a">Yin X, Lai GGY, Seow A, Tan DSW, Lim DW, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://www.nature.com/articles/s41598-021-00929-9" target="_blank" rel="noopener">Family history and lung cancer risk among Chinese women (Singapore)</a> · <em>Scientific Reports</em> (2021)</div>
+            <div class="a">Yin X, Chan CPY, Seow A, Yau W‑P, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-020-09537-5" target="_blank" rel="noopener">Reproductive factors and lung cancer risk: Systematic review & meta‑analysis</a> · <em>BMC Public Health</em> (2020)</div>
+            <div class="a">Yin X, Zhu Z, Hosgood HD, Lan Q, Seow WJ</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://onlinelibrary.wiley.com/doi/10.1111/1753-0407.12619" target="_blank" rel="noopener">Daytime napping and risk of prediabetes/diabetes in China (CHARLS)</a> · <em>Journal of Diabetes</em> (2018)</div>
+            <div class="a">Yin X, Liu Q, Wei J, Meng X, Jia C</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="awards" class="two">
+      <div class="card">
+        <h2>Honors & Awards</h2>
+        <ul class="list" style="list-style:disc; margin:0 0 0 1.1rem; padding:0">
+          <li>Graduate Student Research Award, SSHSPH, NUS (2023)</li>
+          <li>Outstanding Graduate Student, Shandong Province (2019)</li>
+          <li>Outstanding Graduate Student, Shandong University (2019)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Skills</h2>
+        <div class="chips">
+          <span class="chip">SAS</span><span class="chip">R</span><span class="chip">Stata</span>
+          <span class="chip">Cox & longitudinal models</span>
+          <span class="chip">Mediation</span>
+          <span class="chip">RWE/HEOR</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contact</h2>
+        <p><a href="mailto:yinxin@u.nus.edu">yinxin@u.nus.edu</a> · Singapore</p>
+        <p><a href="https://scholar.google.se/citations?hl=en&user=AJ1Z4ToAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://www.linkedin.com/in/xin-yin-473786183/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Xin Yin. Bright theme. Last updated Aug 2025.</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>`;
+
+export default function SitePreview() {
+  return (
+    <iframe
+      title="Xin Yin — GitHub Pages Preview"
+      srcDoc={HTML}
+      style={{ width: "100%", height: "100vh", border: "0", borderRadius: 12 }}
+    />
+  );
+}
